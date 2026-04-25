@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkzulik=self.webpackChunkzulik||[]).push([[772],{4772:(e,s,u)=>{u.r(s),u.d(s,{default:()=>p});var r=u(1562);class p extends r.A{constructor(){super()}init(){super.init()}pageLoaded(){super.pageLoaded()}update(){super.update()}resize(){super.resize()}destroy(){super.destroy()}}}}]);
+//# sourceMappingURL=772.js.map

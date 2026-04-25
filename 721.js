@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkzulik=self.webpackChunkzulik||[]).push([[721],{6721:(e,s,t)=>{t.r(s),t.d(s,{default:()=>i});var a=t(1562);class i extends a.A{constructor(){super()}async init(){super.init(),await this.initComponent("Loyalty"),await this.initComponent("CouponForm")}pageLoaded(){super.pageLoaded()}update(){super.update()}resize(){super.resize()}destroy(){super.destroy()}}}}]);
+//# sourceMappingURL=721.js.map
