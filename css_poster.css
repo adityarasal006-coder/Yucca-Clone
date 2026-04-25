@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.box{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding-right: 20px;
+    align-self: center;
+}
+h1{
+    color: white; text-align: center; font-size: 100px; margin-top: 5px;
+}
+.a1{
+    color:white; font-size: 30px; padding-right: 50px; margin-left: 900px; 
+}
+.a2{
+    color:white; font-size: 30px; padding-right: 40px;
+
+}
+.a3{
+    color:white; font-size: 30px; padding-right: 30px;
+
+}
+.a4{
+    color:white; font-size: 30px; padding-right: 20px;
+
+}
+.desc{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    font-size:14px;
+    color:#ccc;
+}
+.cta{
+    margin-top:10px;
+    text-decoration:underline;
+    cursor:pointer;
+}
+.bottom{
+    margin-top:40px;
+    background:#e8e0d9;
+    height:300px;
+    border-radius:30px;
+    position:relative;
+    overflow:hidden;
+}
+

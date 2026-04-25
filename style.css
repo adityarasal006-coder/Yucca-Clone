@@ -47,19 +47,16 @@ body {
     width: 100vw;
 }
 
-/* 
- * Reusable Right-To-Left Animation Class
- * Add to target sections to uniformly apply RTL styling and origins
- */
+
 .rtl-animation {
     text-align: right;
     transform-origin: right center !important;
 }
 .rtl-animation > * {
-    direction: rtl; /* If text flow inside should actually invert */
+    direction: rtl; 
 }
 
-/* Header */
+
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -142,13 +139,13 @@ body {
     cursor: pointer;
 }
 
-/* Hero Section */
+
 .hero {
     height: 100vh;
     width: 100vw;
     display: flex;
     position: relative;
-    overflow: hidden; /* For pinning boundaries */
+    overflow: hidden; 
 }
 
 .hero-headline {
@@ -211,7 +208,7 @@ body {
     color: var(--text-main);
 }
 
-/* Lift Sections Wrapper for Horizontal pinning */
+
 .lift-sections {
     position: relative;
     width: 100%;
@@ -233,7 +230,7 @@ body {
 #fs-panel { z-index: 10; }
 #fp-panel { z-index: 20; }
 
-/* Specific styling mimicking the lift themes */
+
 .dark-panel {
     background-color: #16241C;
     color: #F8F6E9;
@@ -255,7 +252,7 @@ body {
     font-weight: 300;
     margin-bottom: 24px;
     letter-spacing: -1.5px;
-    text-align: right; /* RTL Alignment */
+    text-align: right; 
 }
 
 .lift-content p {
@@ -281,7 +278,7 @@ body {
     color: var(--bg-main);
 }
 
-/* --- MEGA MENU --- */
+
 .dropdown-wrapper {
     position: relative;
     height: 100%;
@@ -289,8 +286,8 @@ body {
 
 .mega-menu {
     position: fixed;
-    top: 84px; /* below header */
-    right: 0;  /* Changed from left:0 to originate from the right side */
+    top: 84px; 
+    right: 0;  
     width: 100vw;
     background-color: #FDFCF9;
     padding: 60px;
@@ -376,3 +373,12 @@ body {
     border-top-color: rgba(0,0,0,0.1);
 }
 
+.hero{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    text-align: center;
+}

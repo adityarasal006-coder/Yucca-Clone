@@ -4,7 +4,7 @@ const path = require('path');
 const srcDir = __dirname;
 const destDir = path.join(srcDir, 'refined_project');
 
-// Create directories
+
 const dirs = ['css', 'js', 'utils', ''];
 dirs.forEach(d => {
     const dirPath = path.join(destDir, d);
@@ -13,7 +13,7 @@ dirs.forEach(d => {
     }
 });
 
-// Helper to remove comments
+
 function removeComments(content, ext) {
     if (ext === '.css') {
         return content.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*[\r\n]/gm, '');
@@ -41,7 +41,7 @@ try {
         else if (file === 'flipper.js' || file === 'fetch.js') destPath = path.join(destDir, 'utils', file);
         else if (ext === '.js') destPath = path.join(destDir, 'js', file);
         else if (ext === '.html') destPath = path.join(destDir, file);
-        else return; // skip other files
+        else return; 
         
         let content = fs.readFileSync(fullPath, 'utf8');
         content = removeComments(content, ext);

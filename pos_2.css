@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.box {
+width: 100%;
+height: 100%;
+background-color: black;
+padding-right: 20px;
+align-self: center;
+}
+.a1{
+    color:white; font-size: 10px; padding-right: 20px; margin-left: 1290px; 
+}
+.a2{
+    color:white; font-size: 10px; padding-right: 20px;
+
+}
+.a3{
+    color:white; font-size: 10px; padding-right: 0px;
+
+}
+.a4{
+    color:white; font-size: 10px; padding-right: 20px; padding-top: 5px; margin-right: 10px; 
+}
+.c1{
+    color: white; text-align: center; font-size: 100px; margin: 100px; margin-right: 700px; line-height: 10px;
+}
+.c2{
+    color: white; text-align: center; font-size: 10px; margin: 100px; margin-left: 100px; line-height: 10px;
+}
+.c3{
+    color: white; text-align: center; font-size: 10px; margin: 100px; margin-bottom: 200px; line-height: 10px;
+}
+
+

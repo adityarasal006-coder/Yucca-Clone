@@ -15,12 +15,12 @@ async function fixMistake() {
     let mainJs = await downloadUrl('https://yucca.co.za/wp-content/themes/yucca/dist/main.js');
     let commonJs = await downloadUrl('https://yucca.co.za/wp-content/themes/yucca/dist/common.js');
 
-    // ONLY flip animation values (like 100 or higher) to avoid destroying layout matrices like -50%
+    
     function targetedFlip(code) {
         return code.replace(/(x|xPercent|xVw)\s*:\s*(['"`]?)\s*(-?)([0-9.]+)(%|vw|px|)\2(,?)/g, (match, prefix, quote, sign, num, unit, comma) => {
-            // ONLY flip if the number is NOT 50 (which is always used for centering layout)
+            
             if (num === '50' || parseFloat(num) < 10) {
-                return match; // Don't touch layout variables!
+                return match; 
             }
             const newSign = sign === '-' ? '' : '-'; 
             return `${prefix}:${quote}${newSign}${num}${unit}${quote}${comma}`;
